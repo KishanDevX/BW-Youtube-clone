@@ -1,0 +1,104 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+  color: var(--text-light-700);
+}
+
+:root {
+  --primary-color: #ff0020;
+  --secondary-color: #0f0f0f;
+  --tirtiary-color: #f1f1f1;
+
+  --accent-grey: #272727;
+
+  --gap-sm: 0.5rem;
+  --gap-md: 1rem;
+  --gap-lg: 1.5rem;
+
+  --pad-xsm: 0.4rem;
+  --pad-sm: 1rem;
+  --pad-md: 1.5rem;
+  --pad-lg: 2rem;
+
+  --text-light-700: #e1e1e1;
+  --text-light-600: #e1e1e1c6;
+  --text-light-500: #e1e1e19d;
+  --text-light-400: #e1e1e161;
+
+  --text-dark-700: #171b1e;
+  --text-dark-600: #171b1ebd;
+  --text-dark-500: #171b1e7b;
+  --text-dark-400: #171b1e33;
+
+  --font-size-xsm: 0.7rem;
+  --font-size-sm: 1rem;
+  --font-size-md: 2rem;
+  --font-size-lg: 3rem;
+
+  --font-bold-sm: 100;
+  --font-bold-md: 400;
+  --font-bold-lg: 600;
+  --font-bold-xl: 900;
+}
+
+button,
+ul,
+li,
+a,
+input,
+textarea {
+  all: unset;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Hide scrollbar for Chrome, Safari and Edge */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for Firefox */
+html {
+  scrollbar-width: none;
+}
+
+/* Hide scrollbar for IE and old Edge */
+body {
+  -ms-overflow-style: none;
+}
+
+body {
+  height: 100dvh;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  /* background-color: red; */
+}
+
+.view-area {
+  background-color: var(--secondary-color);
+  height: 100%;
+  width: 100%;
+  max-width: 30rem;
+}
+
+.page-area {
+  height: 92%;
+  width: 100%;
+  overflow-y: auto;
+  /* background-color: yellow; */
+
+  /* background-color: ; */
+}
