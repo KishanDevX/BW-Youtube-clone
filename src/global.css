@@ -35,14 +35,18 @@
   --text-dark-400: #171b1e33;
 
   --font-size-xsm: 0.7rem;
-  --font-size-sm: 1rem;
-  --font-size-md: 2rem;
+  --font-size-sm: 0.8rem;
+  --font-size-md: 1rem;
   --font-size-lg: 3rem;
 
   --font-bold-sm: 100;
   --font-bold-md: 400;
   --font-bold-lg: 600;
   --font-bold-xl: 900;
+
+  --radius-sm: 0.2rem;
+  --radius-md: 0.4rem;
+  --radius-lg: 0.6rem;
 }
 
 button,

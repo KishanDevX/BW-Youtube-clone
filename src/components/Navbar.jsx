@@ -22,7 +22,6 @@ const Navbar = () => {
         <span>Subscriptions</span>
       </NavLink>
       <NavLink to="/user" className="nav-link">
-        {/* <i class="ri-user-line"></i> */}
         <img className="user-dp" src={yt_def_dp} alt="user dp" />
         <span>You</span>
       </NavLink>

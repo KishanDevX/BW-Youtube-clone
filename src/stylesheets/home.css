@@ -1,0 +1,16 @@
+.tag-chips {
+  /* background-color: red; */
+  gap: 0.5rem;
+  width: 100%;
+  display: flex;
+  overflow-x: auto;
+  padding: 0 var(--gap-sm);
+}
+
+.tag-chip {
+  white-space: nowrap;
+  padding: 0.4rem 0.6rem;
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-md);
+  background-color: var(--accent-grey);
+}
